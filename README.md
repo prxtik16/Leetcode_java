@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/prxtik16/Leetcode_java/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/prxtik16/Leetcode_java/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/prxtik16/Leetcode_java/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/prxtik16/Leetcode_java/tree/master/0387-first-unique-character-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/prxtik16/Leetcode_java/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/prxtik16/Leetcode_java/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/prxtik16/Leetcode_java/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/prxtik16/Leetcode_java/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/prxtik16/Leetcode_java/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/prxtik16/Leetcode_java/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/prxtik16/Leetcode_java/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/prxtik16/Leetcode_java/tree/master/0392-is-subsequence) |
 | [1903-largest-odd-number-in-string](https://github.com/prxtik16/Leetcode_java/tree/master/1903-largest-odd-number-in-string) |
 ## Math
@@ -96,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/prxtik16/Leetcode_java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prxtik16/Leetcode_java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prxtik16/Leetcode_java/tree/master/0540-single-element-in-a-sorted-array) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/prxtik16/Leetcode_java/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
