@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prxtik16/Leetcode_java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/prxtik16/Leetcode_java/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/prxtik16/Leetcode_java/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/prxtik16/Leetcode_java/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prxtik16/Leetcode_java/tree/master/0540-single-element-in-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/prxtik16/Leetcode_java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/prxtik16/Leetcode_java/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/prxtik16/Leetcode_java/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/prxtik16/Leetcode_java/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/prxtik16/Leetcode_java/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/prxtik16/Leetcode_java/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/prxtik16/Leetcode_java/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/prxtik16/Leetcode_java/tree/master/0387-first-unique-character-in-a-string) |
 ## Two Pointers
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/prxtik16/Leetcode_java/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prxtik16/Leetcode_java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/prxtik16/Leetcode_java/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/prxtik16/Leetcode_java/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/prxtik16/Leetcode_java/tree/master/0392-is-subsequence) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/prxtik16/Leetcode_java/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Simulation
@@ -58,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/prxtik16/Leetcode_java/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/prxtik16/Leetcode_java/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/prxtik16/Leetcode_java/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/prxtik16/Leetcode_java/tree/master/0349-intersection-of-two-arrays) |
 ## Counting
 |  |
 | ------- |
@@ -98,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0162-find-peak-element](https://github.com/prxtik16/Leetcode_java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prxtik16/Leetcode_java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/prxtik16/Leetcode_java/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prxtik16/Leetcode_java/tree/master/0540-single-element-in-a-sorted-array) |
 ## Queue
 |  |
